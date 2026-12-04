@@ -1,3 +1,3 @@
-# tower defense in bash
+# OVERTHROWN
 
-so yeah i press buttons and make game but in funny shell script okay cool
+OVERTHROWN is a tower defense game written in bash for *[bashed](bashed.hackclub.com)* in which you must defend yourself from getting overthrown by the angry masses with your guards.
